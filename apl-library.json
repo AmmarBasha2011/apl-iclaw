@@ -1,20 +1,20 @@
 {
-  "name": "iclaw",
-  "package": "iclaw",
-  "version": "1.0.0",
-  "title": "مكتبة iclaw — مكتبة inductiveclaw للغة APL للغة APL",
-  "description": "مكتبة inductiveclaw للغة APL. كلمات عربية للغة APL تلف حزمة inductiveclaw.",
-  "entry": "iclaw_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "iclaw"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "iclaw"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-iclaw"
+ "name": "iclaw",
+ "package": "iclaw",
+ "version": "1.0.0",
+ "title": "مكتبة iclaw للغة APL",
+ "description": "مكتبة inductiveclaw للغة APL. كلمات عربية للغة APL تلف حزمة inductiveclaw.",
+ "entry": "iclaw_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "iclaw"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "iclaw"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-iclaw"
 }
